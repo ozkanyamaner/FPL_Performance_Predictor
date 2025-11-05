@@ -1,0 +1,25 @@
+position,cluster_km,cluster_tag,goals_per90,assists_per90,ict_per90,creativity,influence,threat,goal_contrib,clean_sheets,avg_points_3gw,points_per_difficulty,minutes,now_cost,n_players
+Defender,0,Assists/90 / Goal-Contrib / Fixture-Proof,0.0,1.0,3.85,8.2,28.5,2.0,0.417,0.5,7.0,4.167,90.0,54.5,2
+Defender,1,Creativity / ICT / Influence,0.0,0.0,2.981,5.675,16.135,4.31,0.0,0.0,2.545,0.442,78.845,45.93,71
+Defender,2,Clean Sheets / Fixture-Proof / Form(3GW),0.0,0.0,2.844,6.078,15.704,5.87,0.0,1.0,4.522,2.58,87.913,50.826,23
+Defender,3,Goals/90 / Goal-Contrib / ICT,1.167,0.0,10.233,8.7,46.467,33.0,0.444,0.0,4.111,2.333,80.0,50.333,3
+Forward,0,Assists/90 / Goals/90 / Clean Sheets,0.0,0.0,1.244,2.775,1.075,4.5,0.0,0.0,2.083,0.383,52.375,60.25,8
+Forward,1,Goals/90 / Influence / Fixture-Proof,2.222,0.0,17.444,3.8,71.6,82.0,0.667,0.0,9.333,4.333,81.0,148.0,1
+Forward,2,Minutes / Creativity / Threat,0.0,0.0,3.145,11.15,3.175,16.25,0.0,0.125,2.833,0.729,83.375,71.625,8
+Forward,3,Assists/90 / Creativity / Clean Sheets,0.0,1.203,7.822,28.4,23.3,13.5,0.333,0.5,3.333,2.083,75.0,58.0,2
+Forward,4,ICT / Goals/90 / Creativity,2.0,0.0,21.6,33.5,37.0,37.0,0.5,0.0,3.667,3.5,45.0,90.0,1
+Forward,5,Form(3GW) / Clean Sheets / Fixture-Proof,1.061,0.0,8.136,7.3,36.7,33.0,0.417,1.0,8.833,3.0,85.0,72.0,2
+Forward,6,Goal-Contrib / Threat / Influence,1.0,0.0,17.4,23.1,57.6,93.0,1.0,1.0,4.333,3.0,90.0,74.0,1
+Goalkeeper,0,Clean Sheets / Fixture-Proof / Form(3GW),0.0,0.0,1.64,0.0,16.4,0.0,0.0,1.0,3.467,2.567,90.0,47.0,5
+Goalkeeper,1,Goals/90 / Assists/90 / Goal-Contrib,0.0,0.0,1.555,0.0,15.436,0.0,0.0,0.0,2.455,0.568,90.0,46.636,11
+Goalkeeper,2,Influence / ICT / Form(3GW),0.0,0.0,4.4,0.0,44.029,0.0,0.0,0.0,3.0,0.833,90.0,47.857,7
+Goalkeeper,3,Creativity / Form(3GW) / Fixture-Proof,0.0,0.0,0.3,0.1,2.8,0.0,0.0,1.0,6.0,3.0,90.0,58.0,1
+Goalkeeper,4,Creativity / Assists/90 / Goals/90,0.0,0.0,2.1,0.1,20.6,0.0,0.0,0.0,1.667,0.667,90.0,55.0,1
+Midfielder,0,Assists/90 / Goal-Contrib / Creativity,0.0,1.117,6.737,33.742,25.333,7.083,0.625,0.5,4.556,2.66,87.667,61.583,12
+Midfielder,1,Minutes / Form(3GW) / Assists/90,0.0,0.0,2.692,10.32,9.68,5.829,0.0,0.0,2.848,0.688,85.829,56.629,35
+Midfielder,2,Influence / Goals/90 / Fixture-Proof,1.075,0.071,9.941,23.207,46.886,23.286,0.667,0.357,5.429,3.887,84.714,64.214,14
+Midfielder,3,Threat / Fixture-Proof / Goals/90,2.25,0.0,20.588,22.1,85.8,75.0,0.667,1.0,6.0,8.0,80.0,49.0,1
+Midfielder,4,Clean Sheets / Minutes / Fixture-Proof,0.0,0.0,2.416,7.627,4.36,10.0,0.0,1.0,3.022,1.261,80.6,59.4,15
+Midfielder,5,Assists/90 / Goals/90 / Threat,0.0,0.0,3.197,5.507,5.02,6.9,0.0,0.0,2.256,0.489,53.433,56.033,30
+Midfielder,6,Creativity / Threat / ICT,0.0,0.0,7.766,36.385,14.877,23.615,0.0,0.385,3.564,0.865,87.077,67.538,13
+Midfielder,7,Goals/90 / ICT / Influence,2.812,0.0,12.375,0.3,36.2,7.0,0.5,0.0,3.0,3.0,32.0,49.0,1

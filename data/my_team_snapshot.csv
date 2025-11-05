@@ -1,0 +1,16 @@
+player_label,team_label,position_label,now_cost,fixture_difficulty_next,predicted_points,is_captain,multiplier
+Raya,Arsenal,Goalkeeper,58,3,4.894064,False,1
+Calafiori,Arsenal,Defender,58,3,4.0721574,False,1
+Van de Ven,Spurs,Defender,48,3,4.88119,False,1
+Muñoz,Crystal Palace,Defender,57,3,4.119698,False,1
+Enzo,Chelsea,Midfielder,67,2,6.587142,False,1
+Eze,Arsenal,Midfielder,76,3,3.4116106,True,3
+Grealish,Everton,Midfielder,69,2,4.001608,False,1
+Minteh,Brighton,Midfielder,60,3,3.521532,False,1
+Isidor,Sunderland,Forward,56,4,3.981695,False,1
+Woltemade,Newcastle,Forward,75,3,3.370494,False,1
+Thiago,Brentford,Forward,62,3,3.781454,False,1
+Verbruggen,Brighton,Goalkeeper,44,3,0.5349772,False,0
+Cucurella,Chelsea,Defender,61,2,5.8799195,False,0
+Iwobi,Fulham,Midfielder,65,3,2.542367,False,0
+Romero,Spurs,Defender,50,3,2.9842627,False,0
