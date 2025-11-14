@@ -1,5 +1,5 @@
 player_label,team_label,position_label,now_cost,fixture_difficulty_next,predicted_points,is_captain,multiplier,replace_with,new_team,new_points,gain
-Verbruggen,Brighton,Goalkeeper,44,3,0.5349772,False,0,Pickford,Everton,8.014231,7.479
-Romero,Spurs,Defender,50,3,2.9842627,False,0,Trippier,Newcastle,7.0202427,4.036
-Iwobi,Fulham,Midfielder,65,3,2.542367,False,0,Schade,Brentford,7.8494425,5.307
-Woltemade,Newcastle,Forward,75,3,3.370494,False,1,João Pedro,Chelsea,7.4742956,4.104
+Verbruggen,Brighton,Goalkeeper,44,3,1.3844413,False,0,Donnarumma,Man City,5.2440777,3.86
+Van de Ven,Spurs,Defender,48,5,3.7945154,False,1,Senesi,Bournemouth,7.1533923,3.359
+Minteh,Brighton,Midfielder,60,3,2.0734503,False,1,Mbeumo,Man Utd,9.743119,7.67
+Thiago,Brentford,Forward,63,3,2.6239455,False,1,Haaland,Man City,7.481305,4.857

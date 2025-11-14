@@ -1,269 +1,281 @@
 player_label,team_label,position_label,now_cost,avg_points_3gw,fixture_difficulty_next,was_home_next,predicted_points
-Pickford,Everton,Goalkeeper,55,1.6666666666666667,2,True,8.014231
-Schade,Brentford,Midfielder,70,4.666666666666667,3,True,7.8494425
-João Pedro,Chelsea,Forward,74,4.333333333333333,2,True,7.4742956
-Trippier,Newcastle,Defender,50,3.0,2,False,7.0202427
-Haaland,Man City,Forward,148,9.333333333333334,4,True,6.840246
-Gabriel,Arsenal,Defender,66,11.0,3,False,6.753521
-Enzo,Chelsea,Midfielder,67,1.3333333333333333,2,True,6.587142
-Chalobah,Chelsea,Defender,51,4.666666666666667,2,True,6.4468894
-Ndiaye,Everton,Midfielder,65,5.0,2,True,6.3841033
-Kudus,Spurs,Midfielder,66,2.0,3,True,6.166115
-Tuanzebe,Burnley,Defender,39,4.0,2,False,6.071656
-Cullen,Burnley,Midfielder,50,2.0,2,False,6.029955
-Mykolenko,Everton,Defender,49,1.3333333333333333,2,True,6.018926
-Cucurella,Chelsea,Defender,61,5.333333333333333,2,True,5.8799195
-Ekitiké,Liverpool,Forward,86,1.6666666666666667,4,False,5.868762
-Struijk,Leeds,Defender,44,1.3333333333333333,2,True,5.787361
-Senesi,Bournemouth,Defender,50,3.333333333333333,3,False,5.7641435
-Acheampong,Chelsea,Defender,39,6.0,3,False,5.6963444
-Bowen,West Ham,Forward,77,3.0,2,True,5.6587596
-O'Brien,Everton,Defender,49,1.3333333333333333,2,True,5.537599
-Saka,Arsenal,Midfielder,101,4.333333333333333,3,False,5.474365
-Sarr,Crystal Palace,Midfielder,66,2.333333333333333,3,True,5.442783
-P.M.Sarr,Spurs,Midfielder,49,3.6666666666666665,3,True,5.3578835
-B.Fernandes,Man Utd,Midfielder,89,5.666666666666667,3,False,5.3573694
-Livramento,Newcastle,Defender,49,6.0,2,True,5.3402214
-Saliba,Arsenal,Defender,60,4.333333333333333,3,False,5.3119683
-Malen,Aston Villa,Midfielder,51,1.3333333333333333,3,True,5.303732
-Gvardiol,Man City,Defender,59,1.3333333333333333,4,True,5.2760105
-Caicedo,Chelsea,Midfielder,60,4.333333333333333,2,True,5.2689
-Truffert,Bournemouth,Defender,45,4.333333333333333,3,False,5.263835
-Neto,Chelsea,Midfielder,71,7.666666666666667,2,True,5.2628636
-Keane,Everton,Defender,45,2.0,2,True,5.2294345
-Rice,Arsenal,Midfielder,68,7.666666666666667,3,False,5.2207456
-Roefs,Sunderland,Goalkeeper,47,4.333333333333333,4,True,5.215301
-Martinez,Aston Villa,Goalkeeper,50,3.6666666666666665,3,True,5.160695
-Gakpo,Liverpool,Midfielder,76,4.0,4,False,5.153093
-Diakité,Bournemouth,Defender,45,1.3333333333333333,3,False,5.123022
-Rúben,Man City,Defender,55,4.0,4,True,5.107916
-Foden,Man City,Midfielder,80,2.6666666666666665,4,True,5.0985756
-Yarmoliuk,Brentford,Midfielder,50,2.0,3,True,5.078354
-Onana,Aston Villa,Midfielder,48,2.6666666666666665,3,True,5.047278
-Bruno G.,Newcastle,Midfielder,66,5.333333333333333,3,False,5.0236306
-Trossard,Arsenal,Midfielder,69,6.333333333333333,3,False,4.897219
-Raya,Arsenal,Goalkeeper,58,6.0,3,False,4.894064
-Van de Ven,Spurs,Defender,48,8.333333333333334,3,True,4.88119
-M.Salah,Liverpool,Midfielder,142,6.0,4,False,4.879066
-Estêvão,Chelsea,Midfielder,65,4.0,3,False,4.8673463
-Konsa,Aston Villa,Defender,44,3.6666666666666665,3,True,4.7559557
-Laurent,Burnley,Midfielder,49,1.3333333333333333,2,False,4.7372212
-Matheus N.,Man City,Defender,53,3.6666666666666665,4,True,4.699229
-Ugochukwu,Burnley,Midfielder,50,4.666666666666667,2,False,4.5963845
-Semenyo,Bournemouth,Midfielder,81,3.0,3,False,4.546075
-Evanilson,Bournemouth,Forward,70,2.0,3,False,4.544166
-Gordon,Newcastle,Midfielder,75,1.6666666666666667,3,False,4.5354915
-Reijnders,Man City,Midfielder,55,1.6666666666666667,3,True,4.503034
-Welbeck,Brighton,Forward,65,8.333333333333334,3,False,4.5009627
-Mitoma,Brighton,Midfielder,62,3.6666666666666665,2,False,4.4942684
-Raúl,Fulham,Forward,62,4.0,3,False,4.4921885
-Cunha,Man Utd,Midfielder,79,4.666666666666667,3,False,4.443243
-Rodon,Leeds,Defender,41,5.0,3,False,4.4263544
-Mateta,Crystal Palace,Forward,79,9.333333333333334,3,True,4.3999624
-Madueke,Arsenal,Midfielder,68,2.0,4,False,4.398712
-Georginio,Brighton,Midfielder,57,4.0,3,False,4.3921437
-Richarlison,Spurs,Forward,65,2.0,3,True,4.3888764
-Areola,West Ham,Goalkeeper,43,2.333333333333333,2,True,4.3737745
-Dúbravka,Burnley,Goalkeeper,40,4.333333333333333,2,False,4.348106
-Foster,Burnley,Forward,50,3.0,2,True,4.340781
-Garner,Everton,Midfielder,50,2.0,2,True,4.331481
-Tchaouna,Burnley,Midfielder,49,3.0,2,False,4.2955513
-Kelleher,Brentford,Goalkeeper,45,3.0,3,True,4.2922654
-Gibbs-White,Nott'm Forest,Midfielder,73,4.0,2,True,4.2345934
-De Cuyper,Brighton,Defender,43,0.6666666666666666,2,True,4.22638
-Bernardo,Man City,Midfielder,63,1.6666666666666667,4,True,4.199537
-J.Palhinha,Spurs,Midfielder,55,6.0,3,True,4.184459
-Lewis-Potter,Brentford,Defender,49,2.6666666666666665,3,True,4.172546
-L.Paquetá,West Ham,Midfielder,59,4.0,2,True,4.1618114
-Florentino,Burnley,Midfielder,50,4.0,2,False,4.1544867
-Gusto,Chelsea,Defender,49,3.0,2,True,4.152421
-Tarkowski,Everton,Defender,55,2.0,2,True,4.148178
-Donnarumma,Man City,Goalkeeper,57,3.333333333333333,4,True,4.1439495
-Lukić,Fulham,Midfielder,50,3.333333333333333,2,True,4.1283383
-Gana,Everton,Midfielder,54,2.6666666666666665,2,True,4.127361
-Muñoz,Crystal Palace,Defender,57,6.0,3,True,4.119698
-Vicario,Spurs,Goalkeeper,51,3.6666666666666665,3,True,4.110833
-Diarra,Sunderland,Midfielder,53,3.0,3,True,4.0938516
-Spence,Spurs,Defender,45,3.0,3,True,4.0881195
-Calafiori,Arsenal,Defender,58,6.0,3,False,4.0721574
-Todibo,West Ham,Defender,43,1.6666666666666667,2,True,4.046671
-Wood,Nott'm Forest,Forward,72,2.0,3,True,4.0263314
-Grealish,Everton,Midfielder,69,1.0,2,True,4.001608
-Mukiele,Sunderland,Defender,42,6.666666666666667,4,True,4.000171
-James,Chelsea,Defender,55,8.666666666666666,2,True,3.9901145
-Isidor,Sunderland,Forward,56,3.6666666666666665,4,True,3.981695
-Pau,Aston Villa,Defender,43,3.6666666666666665,3,True,3.814149
-Munetsi,Wolves,Midfielder,54,5.333333333333333,3,False,3.8021383
-Šeško,Man Utd,Forward,73,2.333333333333333,3,False,3.7940435
-Digne,Aston Villa,Defender,45,4.0,3,True,3.7876725
-De Ligt,Man Utd,Defender,50,1.3333333333333333,3,False,3.782989
-Thiago,Brentford,Forward,62,5.0,3,True,3.781454
-Estève,Burnley,Defender,40,3.333333333333333,2,False,3.7719312
-Murillo,Nott'm Forest,Defender,53,1.6666666666666667,2,True,3.7543373
-Szoboszlai,Liverpool,Midfielder,65,5.333333333333333,4,False,3.7099068
-Doku,Man City,Midfielder,65,1.3333333333333333,4,True,3.7015336
-Kayode,Brentford,Defender,45,3.6666666666666665,3,True,3.6958091
-J.Timber,Arsenal,Defender,61,6.0,3,False,3.688735
-Mings,Aston Villa,Defender,44,4.666666666666667,2,True,3.6605825
-Cash,Aston Villa,Defender,46,5.666666666666667,3,True,3.6476767
-Gyökeres,Arsenal,Forward,90,3.6666666666666665,3,False,3.6331713
-Savinho,Man City,Midfielder,69,3.333333333333333,3,True,3.6203494
-Milenković,Nott'm Forest,Defender,52,1.0,2,True,3.59222
-Tosin,Chelsea,Defender,43,3.0,3,True,3.5629187
-Elanga,Newcastle,Midfielder,67,1.6666666666666667,2,True,3.5572321
-Watkins,Aston Villa,Forward,85,1.6666666666666667,3,True,3.5560975
-Wieffer,Brighton,Midfielder,49,7.0,3,False,3.5257251
-Minteh,Brighton,Midfielder,60,5.333333333333333,3,False,3.521532
-Kamara,Aston Villa,Midfielder,49,2.0,3,True,3.5147476
-N.Williams,Nott'm Forest,Defender,47,1.0,2,True,3.5055478
-Savona,Nott'm Forest,Defender,45,3.0,2,True,3.4926047
-Bentancur,Spurs,Midfielder,53,6.666666666666667,3,True,3.4762306
-Petrović,Bournemouth,Goalkeeper,45,4.0,3,False,3.472215
-Hume,Sunderland,Defender,45,4.666666666666667,4,True,3.4673736
-Ampadu,Leeds,Midfielder,49,2.333333333333333,3,False,3.4661372
-J.Murphy,Newcastle,Midfielder,61,5.666666666666667,3,False,3.453905
-Scott,Bournemouth,Midfielder,50,3.333333333333333,3,False,3.4483063
-Eze,Arsenal,Midfielder,76,5.666666666666667,3,False,3.4116106
-Joelinton,Newcastle,Midfielder,59,2.333333333333333,3,False,3.4038882
-Guessand,Aston Villa,Midfielder,63,1.3333333333333333,3,True,3.3782763
-Woltemade,Newcastle,Forward,75,3.6666666666666665,3,False,3.370494
-R.Gomes,Wolves,Defender,45,1.0,3,False,3.3681815
-Buendía,Aston Villa,Midfielder,53,4.333333333333333,3,False,3.3650014
-Bayindir,Man Utd,Goalkeeper,48,2.0,2,True,3.3361588
-Lacroix,Crystal Palace,Defender,50,4.333333333333333,3,True,3.3187814
-Collins,Brentford,Defender,49,4.0,3,True,3.3172684
-Rogers,Aston Villa,Midfielder,68,3.6666666666666665,3,True,3.3107197
-Beto,Everton,Forward,52,1.6666666666666667,2,True,3.3045955
-Tielemans,Aston Villa,Midfielder,59,1.6666666666666667,3,False,3.2756348
-Talbi,Sunderland,Midfielder,50,2.0,2,True,3.275546
-Diouf,West Ham,Defender,44,1.3333333333333333,2,True,3.265242
-Wan-Bissaka,West Ham,Defender,43,3.0,2,True,3.237272
-Henderson,Brentford,Midfielder,50,1.6666666666666667,3,True,3.2354105
-Sadiki,Sunderland,Midfielder,50,2.6666666666666665,4,True,3.2245777
-Richards,Crystal Palace,Defender,45,3.6666666666666665,3,True,3.178924
-Okafor,Leeds,Midfielder,55,2.0,3,False,3.1666665
-Walker,Burnley,Defender,44,6.0,2,False,3.149861
-Guéhi,Crystal Palace,Defender,50,6.0,3,True,3.1477437
-Gravenberch,Liverpool,Midfielder,56,4.333333333333333,4,False,3.1467946
-Hudson-Odoi,Nott'm Forest,Midfielder,58,1.3333333333333333,2,True,3.1439226
-Pedro Porro,Spurs,Defender,55,4.666666666666667,3,True,3.1349032
-Burn,Newcastle,Defender,52,1.6666666666666667,3,False,3.1240253
-Veltman,Brighton,Defender,43,2.0,2,False,3.115905
-Henderson,Crystal Palace,Goalkeeper,50,3.0,3,True,3.1056921
-Darlow,Leeds,Goalkeeper,40,1.3333333333333333,2,True,3.1055508
-Hartman,Burnley,Defender,40,4.666666666666667,2,False,3.0973725
-Virgil,Liverpool,Defender,60,3.6666666666666665,4,False,3.045616
-Hermansen,West Ham,Goalkeeper,44,2.6666666666666665,3,True,3.0270817
-Sels,Nott'm Forest,Goalkeeper,48,2.0,2,True,3.024318
-Gudmundsson,Leeds,Defender,40,1.0,3,False,3.0223327
-Wharton,Crystal Palace,Midfielder,50,2.333333333333333,3,True,3.0193446
-Schär,Newcastle,Defender,54,0.6666666666666666,3,False,3.0135102
-O’Reilly,Man City,Defender,49,6.666666666666667,4,True,3.0031228
-Romero,Spurs,Defender,50,0.3333333333333333,3,True,2.9842627
-Anderson,Nott'm Forest,Midfielder,53,3.333333333333333,2,True,2.956989
-Barry,Everton,Forward,57,0.6666666666666666,2,True,2.9536755
-Mac Allister,Liverpool,Midfielder,63,3.0,4,False,2.936577
-Gomes,Wolves,Midfielder,54,1.3333333333333333,3,False,2.931802
-Bogle,Leeds,Defender,45,1.3333333333333333,3,False,2.9142525
-Pope,Newcastle,Goalkeeper,52,2.6666666666666665,3,False,2.905979
-Xhaka,Sunderland,Midfielder,51,5.666666666666667,4,True,2.9034517
-Thiaw,Newcastle,Defender,49,1.3333333333333333,3,False,2.8838644
-Shaw,Man Utd,Defender,45,4.0,3,False,2.8699307
-Amad,Man Utd,Midfielder,63,5.0,3,False,2.8646977
-O.Dango,Brentford,Midfielder,60,5.333333333333333,3,True,2.8302894
-H.Bueno,Wolves,Defender,44,1.0,3,False,2.8213441
-N.Gonzalez,Man City,Midfielder,59,3.0,4,True,2.8196387
-Casemiro,Man Utd,Midfielder,55,9.0,3,False,2.81388
-Wilson,Fulham,Midfielder,52,4.0,3,False,2.726995
-Sangaré,Nott'm Forest,Midfielder,49,0.3333333333333333,4,False,2.7141185
-Xavi,Spurs,Midfielder,67,2.6666666666666665,3,True,2.6989481
-Dewsbury-Hall,Everton,Midfielder,49,2.0,2,True,2.67085
-Berge,Fulham,Midfielder,49,3.0,3,False,2.6351671
-Muniz,Fulham,Forward,54,2.6666666666666665,3,False,2.6348279
-Kilman,West Ham,Defender,43,2.0,2,True,2.6156368
-Damsgaard,Brentford,Midfielder,58,4.0,3,True,2.608738
-A.Becker,Liverpool,Goalkeeper,54,3.333333333333333,3,False,2.6026514
-Van Hecke,Brighton,Defender,44,4.333333333333333,3,False,2.596619
-S.Bueno,Wolves,Defender,44,2.333333333333333,3,False,2.5965989
-Iwobi,Fulham,Midfielder,65,2.6666666666666665,3,False,2.542367
-Mitchell,Crystal Palace,Defender,50,3.0,3,True,2.5366917
-Agbadou,Wolves,Defender,43,-1.0,3,False,2.5263495
-Yoro,Man Utd,Defender,44,1.0,3,False,2.518405
-Tavernier,Bournemouth,Midfielder,55,6.0,3,False,2.5152085
-Bassey,Fulham,Defender,45,2.6666666666666665,3,False,2.5150414
-Bruun Larsen,Burnley,Midfielder,53,1.3333333333333333,4,True,2.5141742
-McGinn,Aston Villa,Midfielder,54,2.0,3,True,2.5130765
-Bergvall,Spurs,Midfielder,54,5.333333333333333,3,False,2.477751
-Mbeumo,Man Utd,Midfielder,84,8.666666666666666,3,False,2.470527
-Ward-Prowse,West Ham,Midfielder,57,2.333333333333333,3,False,2.4683542
-Ndoye,Nott'm Forest,Midfielder,57,1.0,2,True,2.4274793
-Strand Larsen,Wolves,Forward,64,3.333333333333333,3,False,2.4023979
-Mount,Man Utd,Midfielder,59,4.666666666666667,3,True,2.4015777
-Van den Berg,Brentford,Defender,45,4.0,3,True,2.383718
-E.Le Fée,Sunderland,Midfielder,49,4.0,4,True,2.3807406
-Lammens,Man Utd,Goalkeeper,50,2.0,3,False,2.3662667
-Konaté,Liverpool,Defender,54,4.666666666666667,4,False,2.3527725
-Kerkez,Liverpool,Defender,57,2.6666666666666665,3,True,2.3510535
-Anthony,Burnley,Midfielder,57,2.0,2,False,2.3212903
-Leno,Fulham,Goalkeeper,50,4.0,3,False,2.3109906
-M.Fernandes,West Ham,Midfielder,55,4.666666666666667,2,True,2.3059936
-Longstaff,Leeds,Midfielder,49,3.0,3,False,2.2871952
-Wirtz,Liverpool,Midfielder,80,1.3333333333333333,3,True,2.276427
-Zubimendi,Arsenal,Midfielder,55,3.6666666666666665,3,False,2.2758818
-Baleba,Brighton,Midfielder,47,2.0,3,False,2.2703917
-King,Fulham,Midfielder,45,2.0,3,False,2.2634397
-Johnson,Spurs,Midfielder,67,1.6666666666666667,3,True,2.2502067
-Ajer,Brentford,Defender,44,3.6666666666666665,3,True,2.2459056
-Hughes,Crystal Palace,Midfielder,48,2.333333333333333,4,True,2.2402341
-Brooks,Bournemouth,Midfielder,50,0.6666666666666666,3,False,2.2158344
-Sánchez,Chelsea,Goalkeeper,48,4.0,2,True,2.2152271
-Barnes,Newcastle,Midfielder,63,2.0,4,False,2.2119226
-Bobb,Man City,Midfielder,54,2.0,3,True,2.2090914
-C.Jones,Liverpool,Midfielder,54,1.3333333333333333,3,True,2.1810799
-Kamada,Crystal Palace,Midfielder,50,3.0,3,True,2.180055
-Gomez,Brighton,Midfielder,49,6.0,3,False,2.1530375
-Reinildo,Sunderland,Defender,40,1.3333333333333333,4,True,2.1443295
-Odobert,Spurs,Midfielder,53,1.6666666666666667,3,False,2.1438599
-J.Arias,Wolves,Midfielder,51,1.6666666666666667,3,False,2.1221237
-Bellegarde,Wolves,Midfielder,52,1.0,3,False,2.1149025
-Kluivert,Bournemouth,Midfielder,70,3.6666666666666665,4,False,2.1020496
-José Sá,Wolves,Goalkeeper,44,0.6666666666666666,3,False,2.0755434
-Yeremy,Crystal Palace,Midfielder,58,1.6666666666666667,3,True,2.068668
-Andersen,Fulham,Defender,45,2.333333333333333,3,False,2.0586274
-Tanaka,Leeds,Midfielder,48,2.0,3,False,2.0487196
-A.Jimenez,Bournemouth,Defender,45,2.6666666666666665,3,False,2.0187943
-Sessegnon,Fulham,Midfielder,54,6.666666666666667,3,False,2.01043
-Perri,Leeds,Goalkeeper,45,1.0,3,False,2.0088038
-Tete,Fulham,Defender,45,2.6666666666666665,3,False,1.9998977
-Merino,Arsenal,Midfielder,59,1.0,3,False,1.9952198
-Stach,Leeds,Midfielder,50,1.0,3,False,1.9821779
-Souček,West Ham,Midfielder,57,1.3333333333333333,3,True,1.9570041
-Alderete,Sunderland,Defender,41,7.666666666666667,3,False,1.9554738
-Walker-Peters,West Ham,Defender,43,1.0,3,False,1.9453137
-Dunk,Brighton,Defender,45,2.6666666666666665,3,False,1.9202465
-Stones,Man City,Defender,55,0.6666666666666666,3,True,1.899017
-F.Kadıoğlu,Brighton,Defender,44,2.333333333333333,3,False,1.8387586
-Botman,Newcastle,Defender,49,0.6666666666666666,3,False,1.8353271
-Aaronson,Leeds,Midfielder,54,5.0,3,False,1.8284876
-Krejčí,Wolves,Defender,45,1.3333333333333333,3,False,1.7542442
-Füllkrug,West Ham,Forward,56,1.6666666666666667,3,True,1.6874814
-Adams,Bournemouth,Midfielder,50,5.666666666666667,3,False,1.6844746
-Ayari,Brighton,Midfielder,49,2.0,3,False,1.6726428
-Calvert-Lewin,Leeds,Forward,55,2.0,3,False,1.669384
-Ekdal,Burnley,Defender,40,2.0,3,False,1.6587722
-Tchatchoua,Wolves,Defender,45,0.6666666666666666,3,False,1.6397301
-Mamardashvili,Liverpool,Goalkeeper,43,3.333333333333333,4,False,1.6326632
-Morato,Nott'm Forest,Defender,44,1.6666666666666667,4,False,1.6212991
-Bradley,Liverpool,Defender,50,4.0,4,False,1.618192
-Dorgu,Man Utd,Defender,43,0.6666666666666666,3,True,1.5984435
-Tonali,Newcastle,Midfielder,54,1.6666666666666667,3,False,1.5614752
-Castagne,Fulham,Defender,44,2.0,4,False,1.5480455
-Dalot,Man Utd,Defender,44,2.0,3,False,1.4241251
-Udogie,Spurs,Defender,44,1.6666666666666667,3,True,1.3542837
-Ballard,Sunderland,Defender,46,5.333333333333333,4,True,1.3323231
-André,Wolves,Midfielder,54,3.0,3,False,1.2759826
-Johnstone,Wolves,Goalkeeper,45,1.6666666666666667,3,False,1.2046818
-Summerville,West Ham,Midfielder,55,1.3333333333333333,2,True,1.1839774
-Mavropanos,West Ham,Defender,44,1.6666666666666667,3,False,0.74064374
-Verbruggen,Brighton,Goalkeeper,44,3.0,3,False,0.5349772
-Toti,Wolves,Defender,43,0.0,3,False,-0.059413664
+Mbeumo,Man Utd,Midfielder,85,8.0,2,True,9.743119
+B.Fernandes,Man Utd,Midfielder,89,4.666666666666667,2,True,7.7015843
+Enzo,Chelsea,Midfielder,67,2.333333333333333,2,False,7.660656
+Haaland,Man City,Forward,148,6.333333333333333,4,False,7.481305
+Senesi,Bournemouth,Defender,50,3.333333333333333,2,True,7.1533923
+Bruno G.,Newcastle,Midfielder,66,6.0,4,True,7.092195
+Georginio,Brighton,Midfielder,57,2.333333333333333,3,True,7.0891166
+Gabriel,Arsenal,Defender,66,7.333333333333333,3,True,7.054294
+Rice,Arsenal,Midfielder,69,7.333333333333333,3,True,6.8518815
+Richards,Crystal Palace,Defender,45,5.333333333333333,2,False,6.7927623
+Reinildo,Sunderland,Defender,40,1.3333333333333333,3,False,6.7715254
+Trippier,Newcastle,Defender,50,0.6666666666666666,4,True,6.703542
+Acheampong,Chelsea,Defender,39,6.0,3,False,6.6644526
+Konaté,Liverpool,Defender,54,4.0,2,True,6.576385
+Garnacho,Chelsea,Midfielder,64,6.666666666666667,2,False,6.270876
+Livramento,Newcastle,Defender,49,6.0,2,True,6.2400317
+Truffert,Bournemouth,Defender,45,4.0,2,True,6.223698
+Semenyo,Bournemouth,Midfielder,81,1.6666666666666667,2,True,6.1651554
+Wirtz,Liverpool,Midfielder,80,1.6666666666666667,2,True,6.1357293
+Ekitiké,Liverpool,Forward,86,1.6666666666666667,2,True,6.1217136
+Bentancur,Spurs,Midfielder,53,6.666666666666667,3,True,6.0252724
+Sadiki,Sunderland,Midfielder,50,3.0,3,False,5.9977036
+Struijk,Leeds,Defender,44,1.3333333333333333,2,True,5.884093
+Estêvão,Chelsea,Midfielder,65,4.0,3,False,5.875386
+Raya,Arsenal,Goalkeeper,59,4.333333333333333,3,True,5.8017807
+Andersen,Fulham,Defender,45,3.0,2,True,5.6777215
+Gusto,Chelsea,Defender,49,7.0,2,False,5.665501
+João Pedro,Chelsea,Forward,75,6.0,2,False,5.6642647
+Merino,Arsenal,Midfielder,59,2.333333333333333,3,True,5.647185
+Kevin,Fulham,Midfielder,59,2.0,2,True,5.6181216
+Shaw,Man Utd,Defender,45,3.6666666666666665,2,True,5.5972557
+Szoboszlai,Liverpool,Midfielder,66,4.333333333333333,2,True,5.5950336
+Xhaka,Sunderland,Midfielder,51,5.0,3,False,5.5707083
+Gvardiol,Man City,Defender,58,3.333333333333333,4,False,5.543991
+Cunha,Man Utd,Midfielder,79,5.0,2,True,5.4619665
+Diakité,Bournemouth,Defender,45,1.3333333333333333,3,False,5.4372525
+Saliba,Arsenal,Defender,60,2.6666666666666665,3,True,5.2571764
+Donnarumma,Man City,Goalkeeper,57,3.333333333333333,4,False,5.2440777
+Tavernier,Bournemouth,Midfielder,55,5.0,2,True,5.1860733
+Kudus,Spurs,Midfielder,65,2.0,3,True,5.1428885
+Traoré,Sunderland,Midfielder,55,3.0,3,False,5.142313
+Diarra,Sunderland,Midfielder,53,3.0,3,True,5.0723424
+Grealish,Everton,Midfielder,68,2.0,3,False,5.058037
+Neto,Chelsea,Midfielder,71,6.666666666666667,2,False,5.0437746
+Damsgaard,Brentford,Midfielder,58,3.6666666666666665,3,False,5.0364437
+Vicario,Spurs,Goalkeeper,50,3.6666666666666665,5,False,4.994646
+Hume,Sunderland,Defender,45,1.3333333333333333,3,False,4.9723973
+J.Timber,Arsenal,Defender,61,4.333333333333333,3,True,4.9665346
+Elanga,Newcastle,Midfielder,67,1.6666666666666667,2,True,4.962371
+Virgil,Liverpool,Defender,59,3.0,2,True,4.9588842
+Petrović,Bournemouth,Goalkeeper,45,3.6666666666666665,2,True,4.928324
+Henderson,Brentford,Midfielder,50,1.6666666666666667,3,False,4.919877
+Bernardo,Man City,Midfielder,63,3.0,4,False,4.9124722
+Mukiele,Sunderland,Defender,42,2.333333333333333,3,False,4.8452234
+Van Hecke,Brighton,Defender,44,4.666666666666667,3,True,4.824496
+Mitchell,Crystal Palace,Defender,50,6.333333333333333,2,False,4.7926583
+Burn,Newcastle,Defender,52,1.0,4,True,4.775916
+Fofana,Chelsea,Defender,44,4.0,2,False,4.682391
+Johnson,Spurs,Midfielder,67,1.6666666666666667,5,False,4.6177983
+Darlow,Leeds,Goalkeeper,40,1.3333333333333333,2,True,4.608465
+Spence,Spurs,Defender,45,3.0,5,False,4.6053996
+Trossard,Arsenal,Midfielder,69,6.0,3,True,4.600554
+Chalobah,Chelsea,Defender,51,4.666666666666667,2,False,4.5928426
+Rodon,Leeds,Defender,41,5.0,3,True,4.577068
+Lewis-Potter,Brentford,Defender,49,2.6666666666666665,3,True,4.5644555
+O'Brien,Everton,Defender,49,1.3333333333333333,2,True,4.556383
+Anthony,Burnley,Midfielder,57,2.0,3,True,4.548763
+Savinho,Man City,Midfielder,69,1.0,4,False,4.542133
+Leno,Fulham,Goalkeeper,50,3.6666666666666665,2,True,4.521555
+Mateta,Crystal Palace,Forward,80,4.333333333333333,2,False,4.50384
+Tete,Fulham,Defender,45,3.6666666666666665,2,True,4.4798474
+Romero,Spurs,Defender,50,0.6666666666666666,5,False,4.4725432
+Tchaouna,Burnley,Midfielder,49,1.0,3,True,4.4496512
+André,Wolves,Midfielder,53,1.3333333333333333,3,True,4.440839
+Gravenberch,Liverpool,Midfielder,56,4.333333333333333,2,True,4.423249
+Hughes,Crystal Palace,Midfielder,48,2.333333333333333,4,True,4.4180665
+Lammens,Man Utd,Goalkeeper,50,1.3333333333333333,2,True,4.4062276
+Cucurella,Chelsea,Defender,61,4.666666666666667,2,False,4.370294
+Casemiro,Man Utd,Midfielder,55,10.666666666666666,2,True,4.367928
+McGinn,Aston Villa,Midfielder,54,2.333333333333333,3,False,4.3628573
+M.Salah,Liverpool,Midfielder,142,6.0,2,True,4.351405
+Calafiori,Arsenal,Defender,58,4.333333333333333,3,True,4.3429427
+Mings,Aston Villa,Defender,44,4.666666666666667,2,True,4.3373713
+Kamada,Crystal Palace,Midfielder,50,3.333333333333333,2,False,4.3234105
+Rogers,Aston Villa,Midfielder,68,2.0,3,False,4.308104
+Mitoma,Brighton,Midfielder,62,3.6666666666666665,2,False,4.265913
+Raúl,Fulham,Forward,62,3.6666666666666665,2,True,4.264268
+Ndiaye,Everton,Midfielder,66,4.666666666666667,3,False,4.258989
+Laurent,Burnley,Midfielder,49,1.3333333333333333,2,False,4.2541413
+Pope,Newcastle,Goalkeeper,52,3.0,4,True,4.25284
+Xavi,Spurs,Midfielder,67,2.6666666666666665,5,False,4.2286143
+Tosin,Chelsea,Defender,42,3.0,3,True,4.211184
+Foden,Man City,Midfielder,80,2.6666666666666665,4,False,4.1976547
+Caicedo,Chelsea,Midfielder,60,4.666666666666667,2,False,4.170035
+Isidor,Sunderland,Forward,56,3.6666666666666665,3,False,4.1698313
+Madueke,Arsenal,Midfielder,68,2.0,4,False,4.1624527
+Bassey,Fulham,Defender,45,3.0,2,True,4.1574965
+De Ligt,Man Utd,Defender,50,3.6666666666666665,2,True,4.1396422
+Mykolenko,Everton,Defender,49,3.0,3,False,4.129034
+Muñoz,Crystal Palace,Defender,57,4.666666666666667,2,False,4.1030087
+M.Fernandes,West Ham,Midfielder,55,4.666666666666667,4,False,4.101398
+Gordon,Newcastle,Midfielder,74,1.6666666666666667,3,False,4.069827
+Henderson,Crystal Palace,Goalkeeper,50,5.666666666666667,2,False,4.0577073
+Rúben,Man City,Defender,55,4.0,4,False,4.030126
+Tarkowski,Everton,Defender,54,2.6666666666666665,3,False,4.025504
+Veltman,Brighton,Defender,43,2.0,2,False,4.014593
+Roefs,Sunderland,Goalkeeper,47,2.6666666666666665,3,False,4.0138083
+Sessegnon,Fulham,Midfielder,54,7.333333333333333,2,True,4.0110507
+Iwobi,Fulham,Midfielder,65,2.0,2,True,3.9850242
+Lacroix,Crystal Palace,Defender,50,6.0,2,False,3.984979
+Zubimendi,Arsenal,Midfielder,54,4.333333333333333,3,True,3.9608028
+James,Chelsea,Defender,56,8.666666666666666,2,True,3.943673
+Kelleher,Brentford,Goalkeeper,45,1.6666666666666667,3,False,3.9262526
+Malen,Aston Villa,Midfielder,51,1.3333333333333333,3,True,3.9190207
+Sánchez,Chelsea,Goalkeeper,48,4.333333333333333,2,False,3.894702
+Šeško,Man Utd,Forward,73,2.333333333333333,2,True,3.8888576
+Bogle,Leeds,Defender,45,1.3333333333333333,3,True,3.8857894
+R.Gomes,Wolves,Defender,45,1.0,3,False,3.8798842
+Geertruida,Sunderland,Defender,45,1.6666666666666667,3,False,3.8777623
+Amad,Man Utd,Midfielder,63,6.666666666666667,2,True,3.8625216
+Saka,Arsenal,Midfielder,101,6.0,3,True,3.8541782
+Guéhi,Crystal Palace,Defender,51,6.0,3,True,3.849574
+Kluivert,Bournemouth,Midfielder,70,1.3333333333333333,2,True,3.8401418
+Welbeck,Brighton,Forward,65,4.666666666666667,3,True,3.8356173
+O.Dango,Brentford,Midfielder,60,5.666666666666667,3,False,3.8255525
+Gibbs-White,Nott'm Forest,Midfielder,73,6.666666666666667,4,False,3.816364
+Lukić,Fulham,Midfielder,50,3.0,2,True,3.8075023
+Van de Ven,Spurs,Defender,48,8.666666666666666,5,False,3.7945154
+A.Jimenez,Bournemouth,Defender,45,2.0,2,True,3.7582655
+Tielemans,Aston Villa,Midfielder,59,1.6666666666666667,3,False,3.7286701
+Wood,Nott'm Forest,Forward,72,2.0,3,True,3.70412
+Mount,Man Utd,Midfielder,59,4.666666666666667,3,True,3.6869159
+De Cuyper,Brighton,Defender,43,0.6666666666666666,2,True,3.6825576
+Gyökeres,Arsenal,Forward,89,3.6666666666666665,3,False,3.6641393
+Lerma,Crystal Palace,Midfielder,49,4.333333333333333,2,False,3.6512847
+Reijnders,Man City,Midfielder,55,1.6666666666666667,3,True,3.6508086
+Bayindir,Man Utd,Goalkeeper,48,2.0,2,True,3.6251788
+P.M.Sarr,Spurs,Midfielder,48,4.0,5,False,3.6217208
+Ayari,Brighton,Midfielder,49,2.333333333333333,3,True,3.607692
+Flemming,Burnley,Forward,53,6.333333333333333,3,True,3.6061945
+Schade,Brentford,Midfielder,70,5.333333333333333,3,False,3.5946186
+Matheus N.,Man City,Defender,53,5.666666666666667,4,False,3.594054
+Ballard,Sunderland,Defender,46,5.333333333333333,3,False,3.547185
+Woltemade,Newcastle,Forward,74,2.6666666666666665,4,True,3.4893026
+Sarr,Crystal Palace,Midfielder,67,2.6666666666666665,2,False,3.4850457
+J.Arias,Wolves,Midfielder,51,1.6666666666666667,3,False,3.4817297
+Ampadu,Leeds,Midfielder,49,2.333333333333333,3,True,3.4789677
+Bellegarde,Wolves,Midfielder,52,1.6666666666666667,3,True,3.4758599
+Dúbravka,Burnley,Goalkeeper,40,2.0,3,True,3.464235
+Guessand,Aston Villa,Midfielder,62,1.3333333333333333,3,True,3.4614396
+Mamardashvili,Liverpool,Goalkeeper,43,5.333333333333333,2,True,3.4575233
+Joelinton,Newcastle,Midfielder,59,2.333333333333333,3,False,3.4434733
+Walker,Burnley,Defender,44,1.3333333333333333,3,True,3.4284651
+Eze,Arsenal,Midfielder,76,5.333333333333333,3,True,3.4178748
+Munetsi,Wolves,Midfielder,54,5.333333333333333,3,False,3.412772
+Foster,Burnley,Forward,50,3.0,2,True,3.3912241
+Doku,Man City,Midfielder,64,4.666666666666667,4,False,3.3551502
+Gomes,Wolves,Midfielder,53,1.3333333333333333,3,True,3.3482707
+Thiaw,Newcastle,Defender,49,2.0,4,True,3.3425546
+Gakpo,Liverpool,Midfielder,75,2.0,2,True,3.3298175
+Watkins,Aston Villa,Forward,85,2.0,3,False,3.3159063
+Martinez,Aston Villa,Goalkeeper,50,7.666666666666667,3,False,3.2804027
+A.Becker,Liverpool,Goalkeeper,54,3.333333333333333,3,False,3.2707963
+Hudson-Odoi,Nott'm Forest,Midfielder,58,1.3333333333333333,2,True,3.263287
+Okafor,Leeds,Midfielder,55,2.6666666666666665,3,True,3.2281632
+Wilson,Fulham,Midfielder,52,3.6666666666666665,2,True,3.2262692
+Muniz,Fulham,Forward,54,2.6666666666666665,3,False,3.2200894
+Pau,Aston Villa,Defender,43,5.0,3,False,3.2184622
+Bradley,Liverpool,Defender,50,3.333333333333333,2,True,3.2095613
+Estève,Burnley,Defender,40,1.6666666666666667,3,True,3.1988902
+Calvert-Lewin,Leeds,Forward,55,2.0,3,False,3.1934755
+J.Palhinha,Spurs,Midfielder,55,4.0,5,False,3.1892943
+Gomez,Brighton,Midfielder,49,6.666666666666667,3,True,3.1885154
+Barry,Everton,Forward,57,1.0,3,False,3.1709068
+E.Le Fée,Sunderland,Midfielder,49,3.0,3,False,3.1692967
+Ajer,Brentford,Defender,44,3.6666666666666665,3,True,3.1615486
+Van den Berg,Brentford,Defender,45,2.6666666666666665,3,False,3.1336236
+Dunk,Brighton,Defender,45,4.0,3,True,3.1317465
+Richarlison,Spurs,Forward,64,3.6666666666666665,5,False,3.1304295
+Brooks,Bournemouth,Midfielder,50,0.6666666666666666,3,False,3.1303315
+Talbi,Sunderland,Midfielder,50,2.0,2,True,3.1260686
+Bergvall,Spurs,Midfielder,54,5.333333333333333,3,False,3.1237838
+Stach,Leeds,Midfielder,49,1.6666666666666667,3,True,3.1234806
+Savona,Nott'm Forest,Defender,45,3.333333333333333,4,False,3.115385
+King,Fulham,Midfielder,45,1.6666666666666667,2,True,3.1123066
+Scott,Bournemouth,Midfielder,50,3.333333333333333,2,True,3.0789418
+Strand Larsen,Wolves,Forward,63,3.333333333333333,3,True,3.0700955
+Barnes,Newcastle,Midfielder,63,3.6666666666666665,4,True,3.0456398
+Hee Chan,Wolves,Midfielder,58,1.0,3,True,3.0338745
+Maguire,Man Utd,Defender,44,2.0,2,True,3.0117962
+N.Gonzalez,Man City,Midfielder,59,4.0,4,False,3.009229
+Kayode,Brentford,Defender,45,2.0,3,False,3.0062578
+Adams,Bournemouth,Midfielder,50,5.333333333333333,2,True,2.9983752
+Yarmoliuk,Brentford,Midfielder,50,2.333333333333333,3,False,2.9682655
+O’Reilly,Man City,Defender,49,6.666666666666667,4,False,2.937073
+N.Williams,Nott'm Forest,Defender,47,1.3333333333333333,4,False,2.921796
+Krejčí,Wolves,Defender,45,2.0,3,True,2.9176438
+Beto,Everton,Forward,52,1.6666666666666667,2,True,2.8912067
+Gudmundsson,Leeds,Defender,40,1.0,3,True,2.872876
+Morato,Nott'm Forest,Defender,44,1.6666666666666667,4,False,2.863912
+Florentino,Burnley,Midfielder,50,2.6666666666666665,3,True,2.815017
+Berge,Fulham,Midfielder,49,3.0,2,True,2.8046968
+Ward-Prowse,West Ham,Midfielder,56,2.333333333333333,3,False,2.7796159
+Onana,Aston Villa,Midfielder,48,4.333333333333333,3,False,2.7785313
+Bobb,Man City,Midfielder,53,2.0,3,True,2.7755504
+Hermansen,West Ham,Goalkeeper,44,2.6666666666666665,3,True,2.7593796
+Hartman,Burnley,Defender,40,3.0,3,True,2.7499125
+Aaronson,Leeds,Midfielder,54,6.666666666666667,3,True,2.745748
+Bowen,West Ham,Forward,77,3.0,4,False,2.741881
+Evanilson,Bournemouth,Forward,70,1.0,2,True,2.7396843
+Schär,Newcastle,Defender,54,0.6666666666666666,3,False,2.708842
+Pickford,Everton,Goalkeeper,55,3.333333333333333,3,False,2.695863
+Tonali,Newcastle,Midfielder,54,2.333333333333333,4,True,2.6926153
+Garner,Everton,Midfielder,50,2.0,3,False,2.6848493
+Mavropanos,West Ham,Defender,44,1.6666666666666667,3,False,2.654952
+Kamara,Aston Villa,Midfielder,49,2.0,3,False,2.639483
+Igor Jesus,Nott'm Forest,Forward,58,2.333333333333333,4,False,2.6247246
+Thiago,Brentford,Forward,63,6.666666666666667,3,False,2.6239455
+Longstaff,Leeds,Midfielder,49,2.6666666666666665,3,True,2.6237068
+J.Murphy,Newcastle,Midfielder,61,6.0,4,True,2.6149166
+Digne,Aston Villa,Defender,45,5.333333333333333,3,False,2.6100476
+Milenković,Nott'm Forest,Defender,52,2.0,4,False,2.5889482
+Keane,Everton,Defender,45,6.666666666666667,3,False,2.5860581
+Cash,Aston Villa,Defender,46,7.0,3,False,2.5756295
+Odobert,Spurs,Midfielder,53,2.6666666666666665,5,False,2.5597503
+Collins,Brentford,Defender,49,1.6666666666666667,3,False,2.5463312
+Gana,Everton,Midfielder,54,5.333333333333333,3,False,2.538833
+Botman,Newcastle,Defender,49,1.3333333333333333,4,True,2.491409
+Yeremy,Crystal Palace,Midfielder,58,1.6666666666666667,3,True,2.4910545
+Bruun Larsen,Burnley,Midfielder,53,1.3333333333333333,4,True,2.486534
+Stones,Man City,Defender,54,0.6666666666666666,3,True,2.4808383
+Dewsbury-Hall,Everton,Midfielder,49,4.333333333333333,3,False,2.4447908
+Ndoye,Nott'm Forest,Midfielder,57,2.6666666666666665,4,False,2.4296463
+Füllkrug,West Ham,Forward,56,1.6666666666666667,3,True,2.3117847
+L.Paquetá,West Ham,Midfielder,59,4.666666666666667,4,False,2.3114853
+Murillo,Nott'm Forest,Defender,53,1.6666666666666667,4,False,2.2925563
+H.Bueno,Wolves,Defender,44,1.0,3,True,2.2676468
+Kilman,West Ham,Defender,43,1.3333333333333333,4,False,2.2598805
+Pedro Porro,Spurs,Defender,55,5.0,5,False,2.2446854
+Sangaré,Nott'm Forest,Midfielder,49,2.0,4,False,2.2433805
+Wharton,Crystal Palace,Midfielder,50,1.6666666666666667,2,False,2.2265244
+Tanaka,Leeds,Midfielder,48,2.0,3,False,2.225164
+Perri,Leeds,Goalkeeper,45,1.6666666666666667,3,True,2.2129922
+C.Jones,Liverpool,Midfielder,54,1.3333333333333333,3,True,2.1741362
+Ugochukwu,Burnley,Midfielder,50,3.0,3,True,2.16429
+Wieffer,Brighton,Midfielder,49,5.666666666666667,3,True,2.1559386
+Mac Allister,Liverpool,Midfielder,63,2.6666666666666665,2,True,2.1500015
+Kerkez,Liverpool,Defender,57,2.333333333333333,2,True,2.1444087
+Cullen,Burnley,Midfielder,50,4.333333333333333,3,True,2.1352692
+Anderson,Nott'm Forest,Midfielder,53,5.0,4,False,2.1056538
+Yoro,Man Utd,Defender,44,1.0,3,False,2.089716
+Tuanzebe,Burnley,Defender,39,2.333333333333333,3,True,2.078007
+Minteh,Brighton,Midfielder,60,5.666666666666667,3,True,2.0734503
+Iroegbunam,Everton,Midfielder,49,2.0,3,False,2.0445871
+Konsa,Aston Villa,Defender,44,5.0,3,False,1.9792691
+Souček,West Ham,Midfielder,57,1.3333333333333333,3,True,1.9771819
+José Sá,Wolves,Goalkeeper,43,0.6666666666666666,3,False,1.9492377
+Dorgu,Man Utd,Defender,43,1.6666666666666667,2,True,1.9281031
+Walker-Peters,West Ham,Defender,43,1.0,3,False,1.8711932
+Diouf,West Ham,Defender,43,1.3333333333333333,4,False,1.846326
+Castagne,Fulham,Defender,44,2.0,4,False,1.7034463
+Ekdal,Burnley,Defender,40,2.0,3,False,1.6922933
+Areola,West Ham,Goalkeeper,43,2.333333333333333,4,False,1.6780666
+Alderete,Sunderland,Defender,41,7.666666666666667,3,False,1.6675557
+Summerville,West Ham,Midfielder,55,2.6666666666666665,4,False,1.6511046
+Baleba,Brighton,Midfielder,47,1.6666666666666667,3,True,1.6393354
+Dalot,Man Utd,Defender,44,2.0,3,False,1.5255326
+S.Bueno,Wolves,Defender,44,2.333333333333333,3,True,1.4570452
+Verbruggen,Brighton,Goalkeeper,44,4.333333333333333,3,True,1.3844413
+Johnstone,Wolves,Goalkeeper,45,2.0,3,True,1.3813368
+Tchatchoua,Wolves,Defender,45,1.3333333333333333,3,True,1.3677176
+F.Kadıoğlu,Brighton,Defender,44,3.6666666666666665,3,True,1.2821088
+Agbadou,Wolves,Defender,43,-1.0,3,False,1.2812587
+Sels,Nott'm Forest,Goalkeeper,48,2.0,4,False,1.1214201
+Wan-Bissaka,West Ham,Defender,43,3.6666666666666665,4,False,1.0961947
+Buendía,Aston Villa,Midfielder,53,5.0,3,False,0.90843695
+Udogie,Spurs,Defender,44,1.6666666666666667,3,True,0.8925078
+Todibo,West Ham,Defender,43,1.6666666666666667,4,False,0.8783105
+Wilson,West Ham,Forward,58,3.6666666666666665,4,False,0.77848524
+Toti,Wolves,Defender,43,0.3333333333333333,3,True,0.4763415

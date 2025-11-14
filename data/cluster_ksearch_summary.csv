@@ -1,5 +1,5 @@
-position,best_k,best_db,best_silhouette,n_players
-Goalkeeper,4,0.7313478267996156,0.43109979687417194,25
-Defender,7,1.3632484362937678,0.19616391262507857,99
-Midfielder,3,1.6586364214223195,0.19068121291205517,121
-Forward,4,0.9081434404673269,0.19270465031957476,23
+position,k_used,n_players,kept_features
+Goalkeeper,3,25,"clean_sheets, points_per_difficulty, avg_points_3gw, card_ratio, minutes, total_points"
+Defender,5,99,"goals_per90, assists_per90, ict_per90, creativity, influence, threat, goal_contrib, clean_sheets, avg_points_3gw, points_per_difficulty, minutes, total_points, card_ratio"
+Midfielder,5,121,"goals_per90, assists_per90, ict_per90, creativity, influence, threat, goal_contrib, clean_sheets, avg_points_3gw, points_per_difficulty, minutes, total_points, card_ratio"
+Forward,3,23,"goals_per90, assists_per90, ict_per90, creativity, influence, threat, goal_contrib, clean_sheets, avg_points_3gw, points_per_difficulty, minutes, total_points, card_ratio"

@@ -209,76 +209,43 @@ Automatically identify the user’s current Fantasy Premier League (FPL) team us
 
 ---
 
-# Second part of project: Player Clustering (K-Means per Position)
+## 🧩 Player Clustering & Archetype Discovery (Part 2)
 
-### 🎯 Goal  
-Group FPL players into **meaningful style clusters** (e.g., “goal poachers”, “creative midfielders”, “fixture-proof defenders”, “high-volume shot stoppers”) using unsupervised learning.  
-This step forms an **independent sub-project** that adds a second course topic: **clustering algorithms and evaluation metrics**.
-
----
-
-### 🧱 Process Overview  
-1. **Latest player-state extraction:**  
-   For each player we select only their most recent gameweek row from `features.csv`.
-
-2. **Feature engineering & reliability filtering:**  
-   - Outfield players are clustered on performance and style metrics (goals/90, assists/90, ICT stats, creativity, influence, threat, clean sheets, form, etc.).  
-   - Goalkeepers use their own simplified feature set (clean sheets, points_per_difficulty, card ratio, form, total points).  
-   - ✅ Per-90 metrics are zeroed out for players with `< 300 minutes` to avoid inflated values.
-
-3. **Position-wise clustering:**  
-   Players are clustered **separately for each position**, since midfielders, forwards, etc. have fundamentally different statistical profiles.
-
-4. **K selection via Davies–Bouldin with Silhouette tie-break:**  
-   For each position, K is selected using:  
-   - **Davies–Bouldin Index** (primary, lower = better)  
-   - **Silhouette Score** (tie-breaker, higher = better)
-
-5. **Model training:**  
-   Final K-Means is trained with `n_init=20` for stable centroids.
-
-6. **Cluster labeling:**  
-   Each cluster is assigned a **human-readable tag** based on its top standardized centroid features (e.g., `Threat / Goals/90`, `Clean Sheets / Total Points`).
-
-7. **Visualization (PCA):**  
-   A 2D PCA projection is generated for each position to show cluster separation.
+### 🎯 Goal
+Cluster FPL players into **stylistic archetypes** (e.g., Elite Finisher, Creative Midfielder, High-Threat Fullback) using season-level aggregated data and position-wise K-Means.
 
 ---
 
-### 📊 Outputs  
+### 🧱 Process
+- Aggregate each player’s season stats (minutes, clean sheets, total points, per-90 metrics).
+- Apply **300-minute rule**: per-90 values are zeroed for unreliable low-minute players.
+- Cluster **separately per position** (GK/DEF/MID/FWD) using fixed K:
+  - GK=3, DEF=5, MID=5, FWD=3.
+- Scale features and remove zero-variance columns.
+- Train K-Means (`n_init=20`) for stable centroids.
+- Assign **Smart v2 archetype names** based on centroid strengths (finishing, chance creation, threat, influence, etc.).
+- Select top 3–5 representative players closest to each centroid.
+- Generate PCA plots for cluster visualization.
+
+---
+
+### ⚙️ Tools
+- **K-Means** – core clustering algorithm  
+- **StandardScaler** – feature normalization  
+- **PCA** – 2D visualization  
+- **pandas / numpy** – data aggregation & processing  
+- **matplotlib** – plotting cluster maps  
+
+---
+
+### 📄 Outputs
 | File | Description |
 |------|-------------|
-| `data/player_clusters.csv` | Cluster label + tag for every player |
-| `data/cluster_ksearch_summary.csv` | Optimal K and evaluation metrics per position |
-| `data/cluster_centroids_*.csv` | Raw centroid values for interpretation |
-| `plots/cluster_pca_<pos>.png` | PCA scatterplots showing cluster structure |
-| `plots/ksearch_db_*.png` | Davies–Bouldin curves |
-| `plots/ksearch_sil_*.png` | Silhouette curves |
+| `data/player_clusters.csv` | Per-player cluster assignments + raw features |
+| `data/player_archetypes.csv` | Final archetypes with Smart v2 labels + representative players |
+| `data/cluster_summaries.csv` | Cluster sizes + mean stats for each archetype |
+| `data/cluster_ksearch_summary.csv` | K used + retained features per position |
+| `plots/cluster_pca_<pos>.png` | PCA cluster visualizations for each position |
 
 ---
 
-### 📈 Interpretation  
-- Clusters reveal **player styles** rather than just point totals.  
-- Examples of discovered archetypes:  
-  - “High-threat poachers”  
-  - “Chance-creating attacking fullbacks”  
-  - “Fixture-proof keepers”  
-  - “High-minutes defensive anchors”  
-- The 300-minute rule prevents short-appearance players from being misclassified.  
-- PCA plots confirm that roles naturally separate in feature space.
-
----
-
-### ⚙️ Tools  
-- **K-Means** – main clustering algorithm  
-- **Davies–Bouldin & Silhouette** – cluster evaluation  
-- **StandardScaler** – feature normalization  
-- **PCA** – cluster visualization  
-- **pandas / numpy** – data processing  
-- **matplotlib** – plots and diagnostics
-
----
-
-### ✅ Notes  
-- This step satisfies the project requirement of using a **course topic (clustering)** in a technically meaningful way.  
-- Clusters are later usable for improved transfer logic (e.g., avoiding redundant profiles, finding undervalued archetypes).  
